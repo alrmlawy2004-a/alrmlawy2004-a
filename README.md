@@ -1,29 +1,34 @@
-# Alaa Salim Al Ramlawi
+![Alaa Salim Al Ramlawi — Intelligent Systems and Computer Engineering](assets/dashboard/hero.svg)
 
-My field is **Intelligent Systems & Computer Engineering**. I explore software and intelligent systems through hands-on projects in Java, Python, machine learning, data analysis, databases, web interfaces, and networking.
+[**Portfolio ↗**](https://alrmlawy2004-a.github.io/) · [Complete project collection](https://github.com/alrmlawy2004-a/engineering-projects) · [GitHub activity](https://github.com/alrmlawy2004-a#contributions)
 
-[View my portfolio](https://alrmlawy2004-a.github.io)
+I’m Alaa Salim Al Ramlawi. My field is **Intelligent Systems & Computer Engineering**. I build Java and Python projects and explore machine learning, data analysis, databases, static web interfaces and networks.
 
-## My project work
+## About
 
-| Project | What I explore |
+![Project areas: machine learning, Java software, distributed storage simulations, SQL and web interfaces](assets/dashboard/timeline.svg)
+
+## Toolbox
+
+![Java, Python, scikit-learn, pandas, NumPy, MySQL, HTML and CSS](assets/dashboard/stack.svg)
+
+I also use TensorFlow/Keras, Jupyter, Matplotlib, Seaborn, SciPy, XGBoost, PyArrow, Tableau, Maven and Cisco Packet Tracer in my projects.
+
+## GitHub activity
+
+![Public GitHub contributions, repositories and repository languages](assets/dashboard/activity.svg)
+
+[![My GitHub contribution calendar for the last 12 months](assets/dashboard/contributions.svg)](https://github.com/alrmlawy2004-a#contributions)
+
+## Selected projects
+
+| | |
 | --- | --- |
-| [Clinic Management CLI](https://github.com/alrmlawy2004-a/clinic-management-cli) | Role-based console workflows and file-based records in Java |
-| [Customer Churn Classification](https://github.com/alrmlawy2004-a/customer-churn-classification) | Logistic regression and decision trees on telecom customer data |
-| [Human Activity Recognition](https://github.com/alrmlawy2004-a/human-activity-recognition) | PCA, LDA and support vector classification on sensor data |
-| [Wine Quality Classification](https://github.com/alrmlawy2004-a/wine-quality-classification) | Linear SVM and XGBoost comparisons |
-| [HDFS Block Loss Simulation](https://github.com/alrmlawy2004-a/hdfs-block-loss-simulation) | Replicated-block loss simulation |
-| [Relational Store Database](https://github.com/alrmlawy2004-a/engineering-projects/blob/main/databases/online-store.sql) | Relationships, joins and aggregates in SQL |
-| [Product Landing Page](https://github.com/alrmlawy2004-a/engineering-projects/tree/main/web-interfaces/product-landing-page) | Product-page layout with HTML and CSS |
+| [![MNIST Autoencoder — handwritten digit reconstruction with TensorFlow and Keras](assets/dashboard/project-mnist.svg)](https://github.com/alrmlawy2004-a/mnist-convolutional-autoencoder) | [![Clinic Management — Java console workflows for a clinic](assets/dashboard/project-clinic.svg)](https://github.com/alrmlawy2004-a/clinic-management-cli) |
+| [![Human Activity Recognition — sensor classification with PCA, LDA and SVC](assets/dashboard/project-activity.svg)](https://github.com/alrmlawy2004-a/human-activity-recognition) | [![Customer Churn — logistic regression and decision trees on telecom data](assets/dashboard/project-churn.svg)](https://github.com/alrmlawy2004-a/customer-churn-classification) |
+| [![HDFS Block Loss — simulation of replicated-block loss](assets/dashboard/project-hdfs.svg)](https://github.com/alrmlawy2004-a/hdfs-block-loss-simulation) | [![Store Database — relationships, joins and aggregate queries](assets/dashboard/project-store.svg)](https://github.com/alrmlawy2004-a/engineering-projects/blob/main/databases/online-store.sql) |
+| [![Video Game Sales — Tableau workbook on publishers and genres](assets/dashboard/project-tableau.svg)](https://github.com/alrmlawy2004-a/video-game-sales-tableau) | [![Product Landing Page — HTML and CSS interface](assets/dashboard/project-landing.svg)](https://github.com/alrmlawy2004-a/engineering-projects/tree/main/web-interfaces/product-landing-page) |
 
-[Browse the complete project collection](https://github.com/alrmlawy2004-a/engineering-projects)
+[Wine quality classification](https://github.com/alrmlawy2004-a/wine-quality-classification) · [Storage reliability experiments](https://github.com/alrmlawy2004-a/storage-reliability-experiments) · [All repositories](https://github.com/alrmlawy2004-a?tab=repositories)
 
-## Technologies in my projects
-
-<p>
-<img src="https://cdn.simpleicons.org/python/244f42" alt="Python" title="Python" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/openjdk/244f42" alt="Java" title="Java" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/html5/244f42" alt="HTML" title="HTML" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/css/244f42" alt="CSS" title="CSS" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/mysql/244f42" alt="SQL" title="SQL" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/pandas/244f42" alt="pandas" title="pandas" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/numpy/244f42" alt="NumPy" title="NumPy" width="28" height="28"> &nbsp; <img src="https://cdn.simpleicons.org/scikitlearn/244f42" alt="scikit-learn" title="scikit-learn" width="28" height="28">
-</p>
-
-I also use Matplotlib, Seaborn, SciPy, XGBoost, PyArrow, Jupyter, Tableau, Maven, and Cisco Packet Tracer in the corresponding projects.
-
-My collection includes learning exercises and exploratory notebooks. Each project's README describes its requirements, how to run it, and its current limitations.
+![Terminal footer](assets/dashboard/terminal.svg)

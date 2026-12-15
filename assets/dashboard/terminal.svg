@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80" role="img" aria-labelledby="label">
+<title id="label">Terminal-style footer</title><style>
+  :root {
+    color-scheme: light dark;
+    --bg: #101821; --tile: #172731; --edge: #31444e; --grid: #273b44;
+    --text: #eff8f4; --muted: #b2c6c8; --primary: #6df4c7; --signal: #fac489;
+    --level1: #216552; --level2: #298c71; --level3: #48bc96; --level4: #82ffcc;
+    --c2: #bcbaff; --c3: #ffd39e; --c4: #7bcbfb; --c5: #f6a7c1; --c6: #b4d48e;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f0f7f4; --tile: #ffffff; --edge: #a7c4bc; --grid: #d2e5de;
+      --text: #18362e; --muted: #3e625b; --primary: #00694f; --signal: #9a4c14;
+      --level1: #91cab6; --level2: #54a889; --level3: #24866a; --level4: #005939;
+      --c2: #5d51ac; --c3: #9d561b; --c4: #29688d; --c5: #9b4160; --c6: #587430;
+    }
+  }
+  text { font-family: Consolas, 'Liberation Mono', monospace; }
+  .pixel { transform-box: fill-box; transform-origin: center; animation: assemble 8s var(--d, 0ms) infinite both; }
+  .soft { animation: shimmer 8s var(--d, 0ms) infinite both; }
+  .pulse { animation: pulse 4s var(--d, 0ms) infinite both; }
+  @keyframes assemble {
+    0%, 100% { opacity: .66; transform: scale(.68); }
+    14%, 86% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes shimmer { 0%, 100% { opacity: .66; } 15%, 87% { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: .35; } 36%, 64% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pixel, .soft, .pulse { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="899" height="79" rx="14" fill="var(--bg)" stroke="var(--edge)"/>
+<text x="25" y="33" font-size="21" fill="var(--primary)" font-weight="700" text-anchor="start">git push origin main</text>
+<rect x="27" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:0ms"/>
+<rect x="42" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:28ms"/>
+<rect x="57" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:56ms"/>
+<rect x="72" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:84ms"/>
+<rect x="87" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:112ms"/>
+<rect x="102" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:140ms"/>
+<rect x="117" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:168ms"/>
+<rect x="132" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:196ms"/>
+<rect x="147" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:224ms"/>
+<rect x="162" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:252ms"/>
+<rect x="177" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:280ms"/>
+<rect x="192" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:308ms"/>
+<rect x="207" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:336ms"/>
+<rect x="222" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:364ms"/>
+<rect x="237" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:392ms"/>
+<rect x="252" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:420ms"/>
+<rect x="267" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:448ms"/>
+<rect x="282" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:476ms"/>
+<rect x="297" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:504ms"/>
+<rect x="312" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:532ms"/>
+<rect x="327" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:560ms"/>
+<rect x="342" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:588ms"/>
+<rect x="357" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:616ms"/>
+<rect x="372" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:644ms"/>
+<rect x="387" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:672ms"/>
+<rect x="402" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:700ms"/>
+<rect x="417" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:728ms"/>
+<rect x="432" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:756ms"/>
+<rect x="447" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:784ms"/>
+<rect x="462" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:812ms"/>
+<rect x="477" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:840ms"/>
+<rect x="492" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:868ms"/>
+<rect x="507" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:896ms"/>
+<rect x="522" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:924ms"/>
+<rect x="537" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:952ms"/>
+<rect x="552" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:980ms"/>
+<rect x="567" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1008ms"/>
+<rect x="582" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1036ms"/>
+<rect x="597" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1064ms"/>
+<rect x="612" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1092ms"/>
+<rect x="627" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1120ms"/>
+<rect x="642" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1148ms"/>
+<rect x="657" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1176ms"/>
+<rect x="672" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1204ms"/>
+<rect x="687" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1232ms"/>
+<rect x="702" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1260ms"/>
+<rect x="717" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1288ms"/>
+<rect x="732" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1316ms"/>
+<rect x="747" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1344ms"/>
+<rect x="762" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1372ms"/>
+<rect x="777" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1400ms"/>
+<rect x="792" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1428ms"/>
+<rect x="807" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1456ms"/>
+<rect x="822" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1484ms"/>
+<rect x="837" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1512ms"/>
+<rect x="852" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1540ms"/>
+<rect x="867" y="49" width="10" height="10" rx="2" fill="var(--level3)" class="pixel" style="--d:1568ms"/>
+</svg>

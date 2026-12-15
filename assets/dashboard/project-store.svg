@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="130" viewBox="0 0 435 130" role="img" aria-labelledby="label">
+<title id="label">Store Database — Relational model and queries — MySQL / SQL</title><style>
+  :root {
+    color-scheme: light dark;
+    --bg: #101821; --tile: #172731; --edge: #31444e; --grid: #273b44;
+    --text: #eff8f4; --muted: #b2c6c8; --primary: #6df4c7; --signal: #fac489;
+    --level1: #216552; --level2: #298c71; --level3: #48bc96; --level4: #82ffcc;
+    --c2: #bcbaff; --c3: #ffd39e; --c4: #7bcbfb; --c5: #f6a7c1; --c6: #b4d48e;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f0f7f4; --tile: #ffffff; --edge: #a7c4bc; --grid: #d2e5de;
+      --text: #18362e; --muted: #3e625b; --primary: #00694f; --signal: #9a4c14;
+      --level1: #91cab6; --level2: #54a889; --level3: #24866a; --level4: #005939;
+      --c2: #5d51ac; --c3: #9d561b; --c4: #29688d; --c5: #9b4160; --c6: #587430;
+    }
+  }
+  text { font-family: Consolas, 'Liberation Mono', monospace; }
+  .pixel { transform-box: fill-box; transform-origin: center; animation: assemble 8s var(--d, 0ms) infinite both; }
+  .soft { animation: shimmer 8s var(--d, 0ms) infinite both; }
+  .pulse { animation: pulse 4s var(--d, 0ms) infinite both; }
+  @keyframes assemble {
+    0%, 100% { opacity: .66; transform: scale(.68); }
+    14%, 86% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes shimmer { 0%, 100% { opacity: .66; } 15%, 87% { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: .35; } 36%, 64% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pixel, .soft, .pulse { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="434" height="129" rx="14" fill="var(--bg)" stroke="var(--edge)"/>
+<rect x="17" y="30" width="49" height="49" rx="8" fill="var(--tile)" stroke="var(--edge)"/>
+<path transform="translate(25 38)" d="M5 8c0-6 22-6 22 0s-22 6-22 0v16c0 6 22 6 22 0V8M5 16c0 6 22 6 22 0" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="soft" style="--d:675ms">
+<text x="78" y="51" font-size="26" fill="var(--primary)" font-weight="700" text-anchor="start">Store Database</text>
+</g>
+<text x="78" y="79" font-size="18" fill="var(--text)" font-weight="400" text-anchor="start">Relational model and queries</text>
+<text x="78" y="109" font-size="17" fill="var(--muted)" font-weight="400" text-anchor="start">MySQL / SQL</text>
+<rect x="383" y="18" width="8" height="8" rx="2" fill="var(--signal)" class="pulse" style="--d:650ms"/>
+<rect x="396" y="18" width="8" height="8" rx="2" fill="var(--signal)" class="pulse" style="--d:850ms"/>
+<rect x="409" y="18" width="8" height="8" rx="2" fill="var(--signal)" class="pulse" style="--d:1050ms"/>
+</svg>
